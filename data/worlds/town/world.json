@@ -1,0 +1,18 @@
+{
+    "agent": {
+        "att_bandwidth": 8,
+        "chat_iter": 4,
+        "percept": {
+            "mode": "box",
+            "vision_r": 8
+        }
+    },
+    "world": {
+        "agents": [
+            "月季"
+        ],
+        "interval": 10,
+        "name": "town",
+        "start": "2026-03-18 19:05"
+    }
+}

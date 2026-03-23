@@ -1,0 +1,175 @@
+{
+    "create_time": "2026-03-23 14:57",
+    "diversity": 3,
+    "max_try": 3,
+    "today_plans": [
+        {
+            "decompose": [],
+            "describe": "睡眠",
+            "duration": 60,
+            "start": 0,
+            "unique_id": "plan_4164142523"
+        },
+        {
+            "decompose": [],
+            "describe": "睡眠",
+            "duration": 60,
+            "start": 60,
+            "unique_id": "plan_2418199282"
+        },
+        {
+            "decompose": [],
+            "describe": "睡眠",
+            "duration": 60,
+            "start": 120,
+            "unique_id": "plan_1164316053"
+        },
+        {
+            "decompose": [],
+            "describe": "睡眠",
+            "duration": 60,
+            "start": 180,
+            "unique_id": "plan_3486425319"
+        },
+        {
+            "decompose": [],
+            "describe": "睡眠",
+            "duration": 60,
+            "start": 240,
+            "unique_id": "plan_22765997"
+        },
+        {
+            "decompose": [],
+            "describe": "睡眠",
+            "duration": 60,
+            "start": 300,
+            "unique_id": "plan_3224190806"
+        },
+        {
+            "decompose": [],
+            "describe": "睡眠",
+            "duration": 60,
+            "start": 360,
+            "unique_id": "plan_2504566317"
+        },
+        {
+            "decompose": [],
+            "describe": "起床，整理床铺，洗漱，准备开始新的一天",
+            "duration": 60,
+            "start": 420,
+            "unique_id": "plan_300430949"
+        },
+        {
+            "decompose": [],
+            "describe": "吃早餐，和父母聊天，准备上学用品",
+            "duration": 60,
+            "start": 480,
+            "unique_id": "plan_181921214"
+        },
+        {
+            "decompose": [],
+            "describe": "在学校上课，学习语文和数学",
+            "duration": 60,
+            "start": 540,
+            "unique_id": "plan_2317228318"
+        },
+        {
+            "decompose": [],
+            "describe": "在学校上课，学习科学和美术",
+            "duration": 60,
+            "start": 600,
+            "unique_id": "plan_1698500328"
+        },
+        {
+            "decompose": [],
+            "describe": "在学校上课，体育课或音乐课",
+            "duration": 60,
+            "start": 660,
+            "unique_id": "plan_1140184567"
+        },
+        {
+            "decompose": [],
+            "describe": "在学校吃午餐，和同学们一起吃饭聊天",
+            "duration": 60,
+            "start": 720,
+            "unique_id": "plan_1666326505"
+        },
+        {
+            "decompose": [],
+            "describe": "在学校午休或进行课外阅读",
+            "duration": 60,
+            "start": 780,
+            "unique_id": "plan_3580802990"
+        },
+        {
+            "decompose": [],
+            "describe": "在学校上课，学习英语和社会课",
+            "duration": 60,
+            "start": 840,
+            "unique_id": "plan_1185950520"
+        },
+        {
+            "decompose": [],
+            "describe": "放学回家，和同学们一起走路回家，路上聊天玩耍",
+            "duration": 60,
+            "start": 900,
+            "unique_id": "plan_2362343590"
+        },
+        {
+            "decompose": [],
+            "describe": "做作业，完成当天的学习任务",
+            "duration": 60,
+            "start": 960,
+            "unique_id": "plan_290010943"
+        },
+        {
+            "decompose": [],
+            "describe": "户外活动，在小区里和朋友一起玩耍，如跳绳、捉迷藏",
+            "duration": 60,
+            "start": 1020,
+            "unique_id": "plan_959234324"
+        },
+        {
+            "decompose": [],
+            "describe": "吃晚餐，和家人一起吃饭，分享一天的经历",
+            "duration": 60,
+            "start": 1080,
+            "unique_id": "plan_1078189735"
+        },
+        {
+            "decompose": [],
+            "describe": "放松时间，看电视动画片或阅读儿童书籍",
+            "duration": 60,
+            "start": 1140,
+            "unique_id": "plan_2780624118"
+        },
+        {
+            "decompose": [],
+            "describe": "准备睡觉，洗漱，换上睡衣",
+            "duration": 60,
+            "start": 1200,
+            "unique_id": "plan_4104849639"
+        },
+        {
+            "decompose": [],
+            "describe": "睡眠",
+            "duration": 60,
+            "start": 1260,
+            "unique_id": "plan_1634634407"
+        },
+        {
+            "decompose": [],
+            "describe": "睡眠",
+            "duration": 60,
+            "start": 1320,
+            "unique_id": "plan_1971219625"
+        },
+        {
+            "decompose": [],
+            "describe": "睡眠",
+            "duration": 60,
+            "start": 1380,
+            "unique_id": "plan_1722945107"
+        }
+    ]
+}

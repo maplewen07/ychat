@@ -1,0 +1,47 @@
+{
+    "associate": {
+        "embedding": {
+            "api_key": "sk-kouri-Le3thLsPfSTIhZmZDW7Df2IRtyUCdZvYYXg1by4uJWNqXaoy",
+            "base_url": "https://api.kourichat.com/v1",
+            "model": "text-embedding-3-small",
+            "provider": "kourichat"
+        },
+        "max_importance": 10,
+        "max_memory": -1,
+        "memory": {},
+        "name": "",
+        "retention": 8,
+        "retrieve_config": {
+            "importance_weight": 2.0,
+            "recency_decay": 0.9950000047683716,
+            "recency_weight": 0.5,
+            "relevance_weight": 3.0,
+            "retrieve_max": 10
+        }
+    },
+    "info": {
+        "age": 9,
+        "currently": "正在探索自己感兴趣的领域",
+        "daily_plan": "月季上午九点上学，下午三点放学",
+        "innate": "可爱、开朗、外向",
+        "learned": "月季是小学三年级的小女孩。她生性开朗，喜欢和人互动。积极探索世界",
+        "lifestyle": "月季早上七点起床，晚上八点多睡觉。",
+        "name": "月季",
+        "poignancy_max": 100,
+        "retention": 8
+    },
+    "llm": {
+        "think": {
+            "api_key": "sk-63496adf8aa5447488dbb9b3c825ccd3",
+            "base_url": "https://api.deepseek.com/v1",
+            "model": "deepseek-chat",
+            "provider": "deepseek"
+        },
+        "chat" : {
+            "api_key": "sk-kouri-Le3thLsPfSTIhZmZDW7Df2IRtyUCdZvYYXg1by4uJWNqXaoy",
+            "base_url": "https://api.kourichat.com/v1",
+            "model": "gpt-5-chat-latest",
+            "provider": "kourichat"
+        }
+    }
+}

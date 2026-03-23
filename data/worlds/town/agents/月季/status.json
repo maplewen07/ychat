@@ -1,0 +1,30 @@
+{
+    "action": {
+        "duration": 0,
+        "end_time": "",
+        "event": {
+            "address": [],
+            "describe": "",
+            "object": "空闲",
+            "predicate": "此时",
+            "subject": ""
+        },
+        "obj_event": {
+            "address": [],
+            "describe": "",
+            "object": "空闲",
+            "predicate": "此时",
+            "subject": ""
+        },
+        "start_time": "",
+        "unique_id": "Null"
+    },
+    "coord": {
+        "x": 50,
+        "y": 70
+    },
+    "currently": "",
+    "name": "",
+    "path": [],
+    "poignancy": 0
+}
